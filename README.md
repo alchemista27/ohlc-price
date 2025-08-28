@@ -23,6 +23,7 @@ This project aims to build a predictive model for forecasting cryptocurrency pri
 ## Data
 
 The dataset includes the following columns:
+
 - `timestamp`
 - `mint_address`
 - `open`
@@ -37,11 +38,6 @@ The dataset includes the following columns:
 - Analyze feature importance and model interpretability.
 - Compare different modeling approaches.
 
-## Ignore all files in the dataset folder
-*
-
-## But keep this file so the folder is tracked
-!.gitignore
 
 ## License
 
